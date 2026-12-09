@@ -21,7 +21,7 @@ make -j 192
 
 cd /scratch/aripoll/athena_out/outputs 
 
-cp /scratch/aripoll/athena/inputs/mhd/athinput.jet_blast_exp_h .
+cp /scratch/aripoll/athena/inputs/mhd/athinput.jet_blast_param_hitheta .
 
-mpiexec -n 384 /scratch/aripoll/athena/bin/athena -i athinput.jet_blast_exp_h
+mpiexec -n 384 /scratch/aripoll/athena/bin/athena -i athinput.jet_blast_param_hitheta
 
